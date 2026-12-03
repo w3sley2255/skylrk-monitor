@@ -1,305 +1,502 @@
 {
   "schema_version": 1,
   "last_check": {
-    "utc": "2026-12-02T15:46:09+00:00",
-    "hkt": "2026-12-02T23:46:09+08:00",
+    "utc": "2026-12-03T17:30:44+00:00",
+    "hkt": "2026-12-04T01:30:44+08:00",
     "status": "ok",
-    "products_tracked": 4
+    "products_tracked": 14
   },
   "products": {
-    "8259793748147": {
-      "id": "8259793748147",
-      "handle": "hoodie",
-      "title": "HOODIE",
-      "product_type": "HOODIES",
+    "8474515636403": {
+      "id": "8474515636403",
+      "handle": "juice-i",
+      "title": "JUICE",
+      "product_type": "Accessories",
       "tags": [
-        "11.24 restock",
-        "afterHB",
-        "apparel",
-        "ecom 10.23",
-        "ECOM 11.12",
-        "ECOM 11.23",
-        "HB",
-        "HOODIES",
-        "korea-pop-up 10.22",
-        "preorder",
-        "Shop",
-        "skylrkw2",
-        "style-hoodie"
-      ],
-      "url": "https://skylrk.com/products/hoodie",
-      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/HOODIE_CAVE_v2_FRONTcopy.png",
-      "price": "140.00",
-      "currency": "USD",
-      "colors": [
-        "JELLY"
-      ],
-      "overall_available": true,
-      "variants": {
-        "44911542501555": {
-          "id": "44911542501555",
-          "size_raw": "XS",
-          "size": "XS",
-          "color": "JELLY",
-          "price": "140.00",
-          "available": true
-        },
-        "44911542468787": {
-          "id": "44911542468787",
-          "size_raw": "S",
-          "size": "S",
-          "color": "JELLY",
-          "price": "140.00",
-          "available": false
-        },
-        "44911542436019": {
-          "id": "44911542436019",
-          "size_raw": "M",
-          "size": "M",
-          "color": "JELLY",
-          "price": "140.00",
-          "available": false
-        },
-        "44911542403251": {
-          "id": "44911542403251",
-          "size_raw": "L",
-          "size": "L",
-          "color": "JELLY",
-          "price": "140.00",
-          "available": false
-        },
-        "44911542370483": {
-          "id": "44911542370483",
-          "size_raw": "XL",
-          "size": "XL",
-          "color": "JELLY",
-          "price": "140.00",
-          "available": false
-        },
-        "44911542337715": {
-          "id": "44911542337715",
-          "size_raw": "2XL",
-          "size": "2XL",
-          "color": "JELLY",
-          "price": "140.00",
-          "available": true
-        }
-      },
-      "first_seen_utc": "2026-11-25T19:11:22+00:00"
-    },
-    "8466385535155": {
-      "id": "8466385535155",
-      "handle": "sweats-cave",
-      "title": "SWEATS",
-      "product_type": "BOTTOMS",
-      "tags": [
-        "09.17 DROP_evergreen",
-        "11.12 restock",
+        "12.06 AUDIO",
         "Coachella",
-        "jbbday"
+        "coachella-skylrk",
+        "coachella-skylrk-2",
+        "coachella-skylrk-2-online",
+        "nyc-online",
+        "nyc-pop-up",
+        "style-juice1"
       ],
-      "url": "https://skylrk.com/products/sweats-cave",
-      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/SLB016-1006-FRONT.png",
-      "price": "140.00",
+      "url": "https://skylrk.com/products/juice-i",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/juice-i_blue-v1-88ea4a.png",
+      "price": "60.00",
       "currency": "USD",
       "colors": [
-        "CAVE"
+        "FACTORY",
+        "FROG",
+        "POWDER",
+        "SUPER BLUE"
       ],
-      "overall_available": true,
+      "overall_available": false,
       "variants": {
-        "45393875075251": {
-          "id": "45393875075251",
-          "size_raw": "XS",
-          "size": "XS",
-          "color": "CAVE",
-          "price": "140.00",
+        "45447734132915": {
+          "id": "45447734132915",
+          "size_raw": null,
+          "size": null,
+          "color": "SUPER BLUE",
+          "price": "60.00",
           "available": false
         },
-        "45393875108019": {
-          "id": "45393875108019",
-          "size_raw": "S",
-          "size": "S",
-          "color": "CAVE",
-          "price": "140.00",
+        "45447734165683": {
+          "id": "45447734165683",
+          "size_raw": null,
+          "size": null,
+          "color": "FROG",
+          "price": "60.00",
           "available": false
         },
-        "45393875140787": {
-          "id": "45393875140787",
-          "size_raw": "M",
-          "size": "M",
-          "color": "CAVE",
-          "price": "140.00",
+        "45447734198451": {
+          "id": "45447734198451",
+          "size_raw": null,
+          "size": null,
+          "color": "POWDER",
+          "price": "60.00",
           "available": false
         },
-        "45393875173555": {
-          "id": "45393875173555",
-          "size_raw": "L",
-          "size": "L",
-          "color": "CAVE",
-          "price": "140.00",
-          "available": true
-        },
-        "45393875206323": {
-          "id": "45393875206323",
-          "size_raw": "XL",
-          "size": "XL",
-          "color": "CAVE",
-          "price": "140.00",
-          "available": true
-        },
-        "45393875239091": {
-          "id": "45393875239091",
-          "size_raw": "2XL",
-          "size": "2XL",
-          "color": "CAVE",
-          "price": "140.00",
-          "available": true
+        "46565528535219": {
+          "id": "46565528535219",
+          "size_raw": null,
+          "size": null,
+          "color": "FACTORY",
+          "price": "60.00",
+          "available": false
         }
       },
-      "first_seen_utc": "2026-11-13T07:54:05+00:00"
+      "first_seen_utc": "2026-12-03T17:30:44+00:00"
     },
-    "8465996284083": {
-      "id": "8465996284083",
-      "handle": "reverse-sweats-jogger-iris",
-      "title": "REVERSE SWEATS JOGGER",
-      "product_type": "BOTTOMS",
+    "8551792771251": {
+      "id": "8551792771251",
+      "handle": "domo",
+      "title": "DOMO (S)",
+      "product_type": "SPEAKERS",
       "tags": [
-        "09.24 refresh",
-        "11.12 restock",
-        "260501",
-        "jbbday",
-        "style-reverseSweatsJogger"
+        "nyc-pop-up",
+        "style-domoS"
       ],
-      "url": "https://skylrk.com/products/reverse-sweats-jogger-iris",
-      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/REVERSEJOGGER_IRIS_CINCHEDFRONT.png",
-      "price": "160.00",
+      "url": "https://skylrk.com/products/domo",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/domo-s-frog-serifa-1.webp",
+      "price": "99.00",
       "currency": "USD",
       "colors": [
-        "IRIS"
+        "FROG"
       ],
-      "overall_available": true,
+      "overall_available": false,
       "variants": {
-        "45392659316915": {
-          "id": "45392659316915",
-          "size_raw": "XS",
-          "size": "XS",
-          "color": "IRIS",
-          "price": "160.00",
+        "45671033372851": {
+          "id": "45671033372851",
+          "size_raw": null,
+          "size": null,
+          "color": "FROG",
+          "price": "99.00",
           "available": false
-        },
-        "45392659349683": {
-          "id": "45392659349683",
-          "size_raw": "S",
-          "size": "S",
-          "color": "IRIS",
-          "price": "160.00",
-          "available": false
-        },
-        "45392659382451": {
-          "id": "45392659382451",
-          "size_raw": "M",
-          "size": "M",
-          "color": "IRIS",
-          "price": "160.00",
-          "available": false
-        },
-        "45392659415219": {
-          "id": "45392659415219",
-          "size_raw": "L",
-          "size": "L",
-          "color": "IRIS",
-          "price": "160.00",
-          "available": true
-        },
-        "45392659447987": {
-          "id": "45392659447987",
-          "size_raw": "XL",
-          "size": "XL",
-          "color": "IRIS",
-          "price": "160.00",
-          "available": true
-        },
-        "45392659480755": {
-          "id": "45392659480755",
-          "size_raw": "2XL",
-          "size": "2XL",
-          "color": "IRIS",
-          "price": "160.00",
-          "available": true
         }
       },
-      "first_seen_utc": "2026-11-13T07:54:05+00:00"
+      "first_seen_utc": "2026-12-03T17:30:44+00:00"
     },
-    "8465954078899": {
-      "id": "8465954078899",
-      "handle": "reverse-sweats-jogger-lime",
-      "title": "REVERSE SWEATS JOGGER",
-      "product_type": "BOTTOMS",
+    "8817541906611": {
+      "id": "8817541906611",
+      "handle": "usb-c-charging-cable",
+      "title": "USB-C CHARGING CABLE",
+      "product_type": "CABLES",
       "tags": [
-        "11.12 restock",
-        "260501",
-        "jbbday",
-        "style-reverseSweatsJogger"
+        "12.06 AUDIO"
       ],
-      "url": "https://skylrk.com/products/reverse-sweats-jogger-lime",
-      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/REVERSEJOGGER_LIME_CINCHEDFRONT.png",
-      "price": "160.00",
+      "url": "https://skylrk.com/products/usb-c-charging-cable",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/cable-usbc-factory_01_coil.png",
+      "price": "20.00",
       "currency": "USD",
       "colors": [
-        "LIME"
+        "FACTORY",
+        "FROG",
+        "POWDER",
+        "SUPER BLUE"
       ],
-      "overall_available": true,
+      "overall_available": false,
       "variants": {
-        "45392565534899": {
-          "id": "45392565534899",
-          "size_raw": "XS",
-          "size": "XS",
-          "color": "LIME",
-          "price": "160.00",
-          "available": true
+        "46563323412659": {
+          "id": "46563323412659",
+          "size_raw": null,
+          "size": null,
+          "color": "FACTORY",
+          "price": "20.00",
+          "available": false
         },
-        "45392565567667": {
-          "id": "45392565567667",
-          "size_raw": "S",
-          "size": "S",
-          "color": "LIME",
-          "price": "160.00",
-          "available": true
+        "46563323445427": {
+          "id": "46563323445427",
+          "size_raw": null,
+          "size": null,
+          "color": "SUPER BLUE",
+          "price": "20.00",
+          "available": false
         },
-        "45392565600435": {
-          "id": "45392565600435",
-          "size_raw": "M",
-          "size": "M",
-          "color": "LIME",
-          "price": "160.00",
-          "available": true
+        "46563323478195": {
+          "id": "46563323478195",
+          "size_raw": null,
+          "size": null,
+          "color": "FROG",
+          "price": "20.00",
+          "available": false
         },
-        "45392565633203": {
-          "id": "45392565633203",
-          "size_raw": "L",
-          "size": "L",
-          "color": "LIME",
-          "price": "160.00",
-          "available": true
-        },
-        "45392565665971": {
-          "id": "45392565665971",
-          "size_raw": "XL",
-          "size": "XL",
-          "color": "LIME",
-          "price": "160.00",
-          "available": true
-        },
-        "45392565698739": {
-          "id": "45392565698739",
-          "size_raw": "2XL",
-          "size": "2XL",
-          "color": "LIME",
-          "price": "160.00",
-          "available": true
+        "46563323510963": {
+          "id": "46563323510963",
+          "size_raw": null,
+          "size": null,
+          "color": "POWDER",
+          "price": "20.00",
+          "available": false
         }
       },
-      "first_seen_utc": "2026-11-13T07:54:05+00:00"
+      "first_seen_utc": "2026-12-03T17:30:44+00:00"
+    },
+    "8817541841075": {
+      "id": "8817541841075",
+      "handle": "domo-m-powder",
+      "title": "DOMO (M)",
+      "product_type": "SPEAKERS",
+      "tags": [
+        "12.06 AUDIO",
+        "style-domoM"
+      ],
+      "url": "https://skylrk.com/products/domo-m-powder",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/domo-m-powder-1__domo-m-powder-1.webp",
+      "price": "199.00",
+      "currency": "USD",
+      "colors": [
+        "POWDER"
+      ],
+      "overall_available": false,
+      "variants": {
+        "46563323347123": {
+          "id": "46563323347123",
+          "size_raw": null,
+          "size": null,
+          "color": "POWDER",
+          "price": "199.00",
+          "available": false
+        }
+      },
+      "first_seen_utc": "2026-12-03T17:30:44+00:00"
+    },
+    "8817541808307": {
+      "id": "8817541808307",
+      "handle": "domo-m-jet",
+      "title": "DOMO (M)",
+      "product_type": "SPEAKERS",
+      "tags": [
+        "12.06 AUDIO",
+        "style-domoM"
+      ],
+      "url": "https://skylrk.com/products/domo-m-jet",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/domo-m-jet-1__domo-m-jet-1.webp",
+      "price": "199.00",
+      "currency": "USD",
+      "colors": [
+        "JET"
+      ],
+      "overall_available": false,
+      "variants": {
+        "46563323314355": {
+          "id": "46563323314355",
+          "size_raw": null,
+          "size": null,
+          "color": "JET",
+          "price": "199.00",
+          "available": false
+        }
+      },
+      "first_seen_utc": "2026-12-03T17:30:44+00:00"
+    },
+    "8783966765235": {
+      "id": "8783966765235",
+      "handle": "domo-m-frog",
+      "title": "DOMO (M)",
+      "product_type": "SPEAKERS",
+      "tags": [
+        "12.06 AUDIO",
+        "style-domoM"
+      ],
+      "url": "https://skylrk.com/products/domo-m-frog",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/domo-m-frog-1__domo-m-frog-1.webp",
+      "price": "199.00",
+      "currency": "USD",
+      "colors": [
+        "FROG"
+      ],
+      "overall_available": false,
+      "variants": {
+        "46444675072179": {
+          "id": "46444675072179",
+          "size_raw": null,
+          "size": null,
+          "color": "FROG",
+          "price": "199.00",
+          "available": false
+        }
+      },
+      "first_seen_utc": "2026-12-03T17:30:44+00:00"
+    },
+    "8783961260211": {
+      "id": "8783961260211",
+      "handle": "in-ear-wired-earbuds-3",
+      "title": "LED IN-EAR WIRED EARBUDS",
+      "product_type": "EARPHONES",
+      "tags": [
+        "12.06 AUDIO",
+        "style-ledEarbuds"
+      ],
+      "url": "https://skylrk.com/products/in-ear-wired-earbuds-3",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/earphones-lake-1__earphones-lake-1.webp",
+      "price": "25.00",
+      "currency": "USD",
+      "colors": [
+        "LAKE"
+      ],
+      "overall_available": false,
+      "variants": {
+        "46444595806387": {
+          "id": "46444595806387",
+          "size_raw": null,
+          "size": null,
+          "color": "LAKE",
+          "price": "25.00",
+          "available": false
+        }
+      },
+      "first_seen_utc": "2026-12-03T17:30:44+00:00"
+    },
+    "8783957721267": {
+      "id": "8783957721267",
+      "handle": "in-ear-wired-earbuds-2",
+      "title": "LED IN-EAR WIRED EARBUDS",
+      "product_type": "EARPHONES",
+      "tags": [
+        "12.06 AUDIO",
+        "style-ledEarbuds"
+      ],
+      "url": "https://skylrk.com/products/in-ear-wired-earbuds-2",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/earphones-pastel-1__earphones-pastel-1.webp",
+      "price": "25.00",
+      "currency": "USD",
+      "colors": [
+        "PASTEL"
+      ],
+      "overall_available": false,
+      "variants": {
+        "46444593348787": {
+          "id": "46444593348787",
+          "size_raw": null,
+          "size": null,
+          "color": "PASTEL",
+          "price": "25.00",
+          "available": false
+        }
+      },
+      "first_seen_utc": "2026-12-03T17:30:44+00:00"
+    },
+    "8783957295283": {
+      "id": "8783957295283",
+      "handle": "in-ear-wired-earbuds-1",
+      "title": "LED IN-EAR WIRED EARBUDS",
+      "product_type": "EARPHONES",
+      "tags": [
+        "12.06 AUDIO",
+        "style-ledEarbuds"
+      ],
+      "url": "https://skylrk.com/products/in-ear-wired-earbuds-1",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/earphones-frog-1__earphones-frog-1.webp",
+      "price": "25.00",
+      "currency": "USD",
+      "colors": [
+        "FROG"
+      ],
+      "overall_available": false,
+      "variants": {
+        "46444588302515": {
+          "id": "46444588302515",
+          "size_raw": null,
+          "size": null,
+          "color": "FROG",
+          "price": "25.00",
+          "available": false
+        }
+      },
+      "first_seen_utc": "2026-12-03T17:30:44+00:00"
+    },
+    "8783956607155": {
+      "id": "8783956607155",
+      "handle": "in-ear-wired-earbuds",
+      "title": "LED IN-EAR WIRED EARBUDS",
+      "product_type": "EARPHONES",
+      "tags": [
+        "12.06 AUDIO",
+        "style-ledEarbuds"
+      ],
+      "url": "https://skylrk.com/products/in-ear-wired-earbuds",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/earphones-paper-1__earphones-paper-1.webp",
+      "price": "25.00",
+      "currency": "USD",
+      "colors": [
+        "PAPER"
+      ],
+      "overall_available": false,
+      "variants": {
+        "46444586926259": {
+          "id": "46444586926259",
+          "size_raw": null,
+          "size": null,
+          "color": "PAPER",
+          "price": "25.00",
+          "available": false
+        }
+      },
+      "first_seen_utc": "2026-12-03T17:30:44+00:00"
+    },
+    "8783956017331": {
+      "id": "8783956017331",
+      "handle": "domo-factory",
+      "title": "DOMO (S)",
+      "product_type": "SPEAKERS",
+      "tags": [
+        "12.06 AUDIO",
+        "style-domoS"
+      ],
+      "url": "https://skylrk.com/products/domo-factory",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/domo-s-factory-1.webp",
+      "price": "99.00",
+      "currency": "USD",
+      "colors": [
+        "FACTORY"
+      ],
+      "overall_available": false,
+      "variants": {
+        "46444585615539": {
+          "id": "46444585615539",
+          "size_raw": null,
+          "size": null,
+          "color": "FACTORY",
+          "price": "99.00",
+          "available": false
+        }
+      },
+      "first_seen_utc": "2026-12-03T17:30:44+00:00"
+    },
+    "8783955165363": {
+      "id": "8783955165363",
+      "handle": "domo-puff",
+      "title": "DOMO (S)",
+      "product_type": "SPEAKERS",
+      "tags": [
+        "12.06 AUDIO",
+        "style-domoS"
+      ],
+      "url": "https://skylrk.com/products/domo-puff",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/domo-s-puff-1.webp",
+      "price": "99.00",
+      "currency": "USD",
+      "colors": [
+        "PUFF"
+      ],
+      "overall_available": false,
+      "variants": {
+        "46444584304819": {
+          "id": "46444584304819",
+          "size_raw": null,
+          "size": null,
+          "color": "PUFF",
+          "price": "99.00",
+          "available": false
+        }
+      },
+      "first_seen_utc": "2026-12-03T17:30:44+00:00"
+    },
+    "8783955034291": {
+      "id": "8783955034291",
+      "handle": "domo-spa",
+      "title": "DOMO (S)",
+      "product_type": "SPEAKERS",
+      "tags": [
+        "12.06 AUDIO",
+        "style-domoS"
+      ],
+      "url": "https://skylrk.com/products/domo-spa",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/domo-s-spa-1.webp",
+      "price": "99.00",
+      "currency": "USD",
+      "colors": [
+        "SPA"
+      ],
+      "overall_available": false,
+      "variants": {
+        "46444583846067": {
+          "id": "46444583846067",
+          "size_raw": null,
+          "size": null,
+          "color": "SPA",
+          "price": "99.00",
+          "available": false
+        }
+      },
+      "first_seen_utc": "2026-12-03T17:30:44+00:00"
+    },
+    "8817541939379": {
+      "id": "8817541939379",
+      "handle": "lightning-charging-cable",
+      "title": "LIGHTNING CHARGING CABLE",
+      "product_type": "CABLES",
+      "tags": [
+        "12.06 AUDIO"
+      ],
+      "url": "https://skylrk.com/products/lightning-charging-cable",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/cable-lightning-factory_01_coil.png",
+      "price": "20.00",
+      "currency": "USD",
+      "colors": [
+        "FACTORY",
+        "FROG",
+        "POWDER",
+        "SUPER BLUE"
+      ],
+      "overall_available": false,
+      "variants": {
+        "46563323543731": {
+          "id": "46563323543731",
+          "size_raw": null,
+          "size": null,
+          "color": "FACTORY",
+          "price": "20.00",
+          "available": false
+        },
+        "46563323576499": {
+          "id": "46563323576499",
+          "size_raw": null,
+          "size": null,
+          "color": "SUPER BLUE",
+          "price": "20.00",
+          "available": false
+        },
+        "46563323609267": {
+          "id": "46563323609267",
+          "size_raw": null,
+          "size": null,
+          "color": "FROG",
+          "price": "20.00",
+          "available": false
+        },
+        "46563323642035": {
+          "id": "46563323642035",
+          "size_raw": null,
+          "size": null,
+          "color": "POWDER",
+          "price": "20.00",
+          "available": false
+        }
+      },
+      "first_seen_utc": "2026-12-03T17:30:44+00:00"
     }
   },
   "ledger": {
@@ -351,6 +548,20 @@
     "update:8373949333683:dd7d9c2bf7d5": "2026-11-13T15:44:11+00:00",
     "update:8373949333683:d1b9de899c2b": "2026-11-15T02:51:01+00:00",
     "update:8373949333683:497afdd8a475": "2026-11-18T00:59:08+00:00",
-    "new:8538095059123": "2026-11-19T21:41:00+00:00"
+    "new:8538095059123": "2026-11-19T21:41:00+00:00",
+    "new:8474515636403": "2026-12-03T17:30:44+00:00",
+    "new:8551792771251": "2026-12-03T17:30:44+00:00",
+    "new:8817541906611": "2026-12-03T17:30:44+00:00",
+    "new:8817541841075": "2026-12-03T17:30:44+00:00",
+    "new:8817541808307": "2026-12-03T17:30:44+00:00",
+    "new:8783966765235": "2026-12-03T17:30:44+00:00",
+    "new:8783961260211": "2026-12-03T17:30:44+00:00",
+    "new:8783957721267": "2026-12-03T17:30:44+00:00",
+    "new:8783957295283": "2026-12-03T17:30:44+00:00",
+    "new:8783956607155": "2026-12-03T17:30:44+00:00",
+    "new:8783956017331": "2026-12-03T17:30:44+00:00",
+    "new:8783955165363": "2026-12-03T17:30:44+00:00",
+    "new:8783955034291": "2026-12-03T17:30:44+00:00",
+    "new:8817541939379": "2026-12-03T17:30:44+00:00"
   }
 }
