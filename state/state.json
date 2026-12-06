@@ -1,12 +1,670 @@
 {
   "schema_version": 1,
   "last_check": {
-    "utc": "2026-12-06T13:10:46+00:00",
-    "hkt": "2026-12-06T21:10:46+08:00",
+    "utc": "2026-12-06T21:15:40+00:00",
+    "hkt": "2026-12-07T05:15:40+08:00",
     "status": "ok",
-    "products_tracked": 14
+    "products_tracked": 25
   },
   "products": {
+    "8746467688627": {
+      "id": "8746467688627",
+      "handle": "hoodie-2",
+      "title": "HOODIE - SUPER BLUE",
+      "product_type": "HOODIES",
+      "tags": [
+        "afterHB",
+        "apparel",
+        "ecom 10.23",
+        "ecom 12.6",
+        "HB",
+        "HOODIES",
+        "korea-pop-up 10.22",
+        "preorder",
+        "Shop",
+        "skylrkw2",
+        "style-hoodie"
+      ],
+      "url": "https://skylrk.com/products/hoodie-2",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/skylrk_4.png",
+      "price": "140.00",
+      "currency": "USD",
+      "colors": [
+        "SUPER BLUE"
+      ],
+      "overall_available": true,
+      "variants": {
+        "46230773006515": {
+          "id": "46230773006515",
+          "size_raw": "XS",
+          "size": "XS",
+          "color": "SUPER BLUE",
+          "price": "140.00",
+          "available": true
+        },
+        "46230773039283": {
+          "id": "46230773039283",
+          "size_raw": "S",
+          "size": "S",
+          "color": "SUPER BLUE",
+          "price": "140.00",
+          "available": true
+        },
+        "46230773072051": {
+          "id": "46230773072051",
+          "size_raw": "M",
+          "size": "M",
+          "color": "SUPER BLUE",
+          "price": "140.00",
+          "available": true
+        },
+        "46230773104819": {
+          "id": "46230773104819",
+          "size_raw": "L",
+          "size": "L",
+          "color": "SUPER BLUE",
+          "price": "140.00",
+          "available": true
+        },
+        "46230773137587": {
+          "id": "46230773137587",
+          "size_raw": "XL",
+          "size": "XL",
+          "color": "SUPER BLUE",
+          "price": "140.00",
+          "available": true
+        },
+        "46230773170355": {
+          "id": "46230773170355",
+          "size_raw": "XXL",
+          "size": "2XL",
+          "color": "SUPER BLUE",
+          "price": "140.00",
+          "available": false
+        }
+      },
+      "first_seen_utc": "2026-12-06T21:15:40+00:00"
+    },
+    "8551796211891": {
+      "id": "8551796211891",
+      "handle": "domo-powder",
+      "title": "DOMO (S)",
+      "product_type": "SPEAKERS",
+      "tags": [
+        "12.06 AUDIO",
+        "korea-pop-up 10.22",
+        "nyc-pop-up",
+        "style-domoS"
+      ],
+      "url": "https://skylrk.com/products/domo-powder",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/domo-s-powder-1.webp",
+      "price": "99.00",
+      "currency": "USD",
+      "colors": [
+        "POWDER"
+      ],
+      "overall_available": true,
+      "variants": {
+        "45671037829299": {
+          "id": "45671037829299",
+          "size_raw": null,
+          "size": null,
+          "color": "POWDER",
+          "price": "99.00",
+          "available": true
+        }
+      },
+      "first_seen_utc": "2026-12-06T21:15:40+00:00"
+    },
+    "8551821934771": {
+      "id": "8551821934771",
+      "handle": "juice-i-1",
+      "title": "JUICE",
+      "product_type": "Accessories",
+      "tags": [
+        "12.06 AUDIO",
+        "korea-pop-up 10.22",
+        "nyc-online",
+        "nyc-pop-up",
+        "style-juice1"
+      ],
+      "url": "https://skylrk.com/products/juice-i-1",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/juice-chalk_1_front.png",
+      "price": "60.00",
+      "currency": "USD",
+      "colors": [
+        "CHALK"
+      ],
+      "overall_available": false,
+      "variants": {
+        "45671094321331": {
+          "id": "45671094321331",
+          "size_raw": null,
+          "size": null,
+          "color": "CHALK",
+          "price": "60.00",
+          "available": false
+        }
+      },
+      "first_seen_utc": "2026-12-06T21:15:40+00:00"
+    },
+    "8551827112115": {
+      "id": "8551827112115",
+      "handle": "juice-i-2",
+      "title": "JUICE",
+      "product_type": "Accessories",
+      "tags": [
+        "12.06 AUDIO",
+        "korea-pop-up 10.22",
+        "nyc-online",
+        "nyc-pop-up",
+        "style-juice1"
+      ],
+      "url": "https://skylrk.com/products/juice-i-2",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/juice-melon_1_front.png",
+      "price": "60.00",
+      "currency": "USD",
+      "colors": [
+        "MELON"
+      ],
+      "overall_available": false,
+      "variants": {
+        "45671099334835": {
+          "id": "45671099334835",
+          "size_raw": null,
+          "size": null,
+          "color": "MELON",
+          "price": "60.00",
+          "available": false
+        }
+      },
+      "first_seen_utc": "2026-12-06T21:15:40+00:00"
+    },
+    "8832987726003": {
+      "id": "8832987726003",
+      "handle": "reverse-sweats-4",
+      "title": "REVERSE SWEATS JOGGER",
+      "product_type": "BOTTOMS",
+      "tags": [
+        "ecom 12.6",
+        "style-reverseSweatsJogger"
+      ],
+      "url": "https://skylrk.com/products/reverse-sweats-4",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/IMG_3363.png",
+      "price": "160.00",
+      "currency": "USD",
+      "colors": [
+        "WARMSTONE"
+      ],
+      "overall_available": true,
+      "variants": {
+        "46639864774835": {
+          "id": "46639864774835",
+          "size_raw": "XS",
+          "size": "XS",
+          "color": "WARMSTONE",
+          "price": "160.00",
+          "available": true
+        },
+        "46639864807603": {
+          "id": "46639864807603",
+          "size_raw": "S",
+          "size": "S",
+          "color": "WARMSTONE",
+          "price": "160.00",
+          "available": true
+        },
+        "46639864840371": {
+          "id": "46639864840371",
+          "size_raw": "M",
+          "size": "M",
+          "color": "WARMSTONE",
+          "price": "160.00",
+          "available": true
+        },
+        "46639864873139": {
+          "id": "46639864873139",
+          "size_raw": "L",
+          "size": "L",
+          "color": "WARMSTONE",
+          "price": "160.00",
+          "available": true
+        },
+        "46639864905907": {
+          "id": "46639864905907",
+          "size_raw": "XL",
+          "size": "XL",
+          "color": "WARMSTONE",
+          "price": "160.00",
+          "available": true
+        },
+        "46639864938675": {
+          "id": "46639864938675",
+          "size_raw": "XXL",
+          "size": "2XL",
+          "color": "WARMSTONE",
+          "price": "160.00",
+          "available": true
+        }
+      },
+      "first_seen_utc": "2026-12-06T21:15:40+00:00"
+    },
+    "8832896991411": {
+      "id": "8832896991411",
+      "handle": "superweight-zip-hoodie",
+      "title": "SUPERWEIGHT ZIP HOODIE",
+      "product_type": "HOODIES",
+      "tags": [
+        "ecom 12.6",
+        "style-doubleHoodie"
+      ],
+      "url": "https://skylrk.com/products/superweight-zip-hoodie",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/IMG_9382.png",
+      "price": "280.00",
+      "currency": "USD",
+      "colors": [
+        "WARMSTONE"
+      ],
+      "overall_available": true,
+      "variants": {
+        "46639760867507": {
+          "id": "46639760867507",
+          "size_raw": "XS",
+          "size": "XS",
+          "color": "WARMSTONE",
+          "price": "280.00",
+          "available": true
+        },
+        "46639760900275": {
+          "id": "46639760900275",
+          "size_raw": "S",
+          "size": "S",
+          "color": "WARMSTONE",
+          "price": "280.00",
+          "available": true
+        },
+        "46639760933043": {
+          "id": "46639760933043",
+          "size_raw": "M",
+          "size": "M",
+          "color": "WARMSTONE",
+          "price": "280.00",
+          "available": true
+        },
+        "46639760965811": {
+          "id": "46639760965811",
+          "size_raw": "L",
+          "size": "L",
+          "color": "WARMSTONE",
+          "price": "280.00",
+          "available": true
+        },
+        "46639760998579": {
+          "id": "46639760998579",
+          "size_raw": "XL",
+          "size": "XL",
+          "color": "WARMSTONE",
+          "price": "280.00",
+          "available": true
+        },
+        "46639761031347": {
+          "id": "46639761031347",
+          "size_raw": "XXL",
+          "size": "2XL",
+          "color": "WARMSTONE",
+          "price": "280.00",
+          "available": true
+        }
+      },
+      "first_seen_utc": "2026-12-06T21:15:40+00:00"
+    },
+    "8787356745907": {
+      "id": "8787356745907",
+      "handle": "superweight-zip-hoodie-berry",
+      "title": "SUPERWEIGHT ZIP HOODIE",
+      "product_type": "HOODIES",
+      "tags": [
+        "ecom 12.6",
+        "style-doubleHoodie"
+      ],
+      "url": "https://skylrk.com/products/superweight-zip-hoodie-berry",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/ZIPHOODIE_BERRY_FRONT.png",
+      "price": "280.00",
+      "currency": "USD",
+      "colors": [
+        "BERRY"
+      ],
+      "overall_available": true,
+      "variants": {
+        "46463013355699": {
+          "id": "46463013355699",
+          "size_raw": "XS",
+          "size": "XS",
+          "color": "BERRY",
+          "price": "280.00",
+          "available": true
+        },
+        "46463013388467": {
+          "id": "46463013388467",
+          "size_raw": "S",
+          "size": "S",
+          "color": "BERRY",
+          "price": "280.00",
+          "available": true
+        },
+        "46463013421235": {
+          "id": "46463013421235",
+          "size_raw": "M",
+          "size": "M",
+          "color": "BERRY",
+          "price": "280.00",
+          "available": true
+        },
+        "46463013454003": {
+          "id": "46463013454003",
+          "size_raw": "L",
+          "size": "L",
+          "color": "BERRY",
+          "price": "280.00",
+          "available": true
+        },
+        "46463013486771": {
+          "id": "46463013486771",
+          "size_raw": "XL",
+          "size": "XL",
+          "color": "BERRY",
+          "price": "280.00",
+          "available": true
+        },
+        "46463013519539": {
+          "id": "46463013519539",
+          "size_raw": "XXL",
+          "size": "2XL",
+          "color": "BERRY",
+          "price": "280.00",
+          "available": true
+        }
+      },
+      "first_seen_utc": "2026-12-06T21:15:40+00:00"
+    },
+    "8787356090547": {
+      "id": "8787356090547",
+      "handle": "superweight-zip-hoodie-fern",
+      "title": "SUPERWEIGHT ZIP HOODIE",
+      "product_type": "HOODIES",
+      "tags": [
+        "ecom 12.6",
+        "style-doubleHoodie"
+      ],
+      "url": "https://skylrk.com/products/superweight-zip-hoodie-fern",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/IMG_9381.png",
+      "price": "280.00",
+      "currency": "USD",
+      "colors": [
+        "FERN"
+      ],
+      "overall_available": true,
+      "variants": {
+        "46463010439347": {
+          "id": "46463010439347",
+          "size_raw": "XS",
+          "size": "XS",
+          "color": "FERN",
+          "price": "280.00",
+          "available": true
+        },
+        "46463010898099": {
+          "id": "46463010898099",
+          "size_raw": "S",
+          "size": "S",
+          "color": "FERN",
+          "price": "280.00",
+          "available": true
+        },
+        "46463010930867": {
+          "id": "46463010930867",
+          "size_raw": "M",
+          "size": "M",
+          "color": "FERN",
+          "price": "280.00",
+          "available": true
+        },
+        "46463010963635": {
+          "id": "46463010963635",
+          "size_raw": "L",
+          "size": "L",
+          "color": "FERN",
+          "price": "280.00",
+          "available": true
+        },
+        "46463010996403": {
+          "id": "46463010996403",
+          "size_raw": "XL",
+          "size": "XL",
+          "color": "FERN",
+          "price": "280.00",
+          "available": true
+        },
+        "46463011029171": {
+          "id": "46463011029171",
+          "size_raw": "XXL",
+          "size": "2XL",
+          "color": "FERN",
+          "price": "280.00",
+          "available": true
+        }
+      },
+      "first_seen_utc": "2026-12-06T21:15:40+00:00"
+    },
+    "8751857926323": {
+      "id": "8751857926323",
+      "handle": "boxer-brief-3-pack-3",
+      "title": "BOXER BRIEF 3-PACK",
+      "product_type": "UNDERWEAR",
+      "tags": [
+        "ACCESSORIES",
+        "apparel",
+        "ecom 12.6",
+        "style-boxerBrief3Pack"
+      ],
+      "url": "https://skylrk.com/products/boxer-brief-3-pack-3",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/BRIEFS_ANGEL_MIST_WARMSTONE_3PACK.png",
+      "price": "45.00",
+      "currency": "USD",
+      "colors": [
+        "MULTI"
+      ],
+      "overall_available": true,
+      "variants": {
+        "46250970644659": {
+          "id": "46250970644659",
+          "size_raw": "XS",
+          "size": "XS",
+          "color": "MULTI",
+          "price": "45.00",
+          "available": true
+        },
+        "46250973757619": {
+          "id": "46250973757619",
+          "size_raw": "S",
+          "size": "S",
+          "color": "MULTI",
+          "price": "45.00",
+          "available": true
+        },
+        "46250973790387": {
+          "id": "46250973790387",
+          "size_raw": "M",
+          "size": "M",
+          "color": "MULTI",
+          "price": "45.00",
+          "available": true
+        },
+        "46250973823155": {
+          "id": "46250973823155",
+          "size_raw": "L",
+          "size": "L",
+          "color": "MULTI",
+          "price": "45.00",
+          "available": true
+        },
+        "46250973855923": {
+          "id": "46250973855923",
+          "size_raw": "XL",
+          "size": "XL",
+          "color": "MULTI",
+          "price": "45.00",
+          "available": true
+        },
+        "46250973888691": {
+          "id": "46250973888691",
+          "size_raw": "XXL",
+          "size": "2XL",
+          "color": "MULTI",
+          "price": "45.00",
+          "available": false
+        }
+      },
+      "first_seen_utc": "2026-12-06T21:15:40+00:00"
+    },
+    "8751854813363": {
+      "id": "8751854813363",
+      "handle": "reverse-sweats-2",
+      "title": "REVERSE SWEATS JOGGER",
+      "product_type": "BOTTOMS",
+      "tags": [
+        "ecom 12.6",
+        "style-reverseSweatsJogger"
+      ],
+      "url": "https://skylrk.com/products/reverse-sweats-2",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/REVERSEJOGGER_SEA_BACK1.png",
+      "price": "160.00",
+      "currency": "USD",
+      "colors": [
+        "SEA"
+      ],
+      "overall_available": true,
+      "variants": {
+        "46250961961139": {
+          "id": "46250961961139",
+          "size_raw": "XS",
+          "size": "XS",
+          "color": "SEA",
+          "price": "160.00",
+          "available": true
+        },
+        "46250961993907": {
+          "id": "46250961993907",
+          "size_raw": "S",
+          "size": "S",
+          "color": "SEA",
+          "price": "160.00",
+          "available": true
+        },
+        "46250962026675": {
+          "id": "46250962026675",
+          "size_raw": "M",
+          "size": "M",
+          "color": "SEA",
+          "price": "160.00",
+          "available": true
+        },
+        "46250962059443": {
+          "id": "46250962059443",
+          "size_raw": "L",
+          "size": "L",
+          "color": "SEA",
+          "price": "160.00",
+          "available": true
+        },
+        "46250962092211": {
+          "id": "46250962092211",
+          "size_raw": "XL",
+          "size": "XL",
+          "color": "SEA",
+          "price": "160.00",
+          "available": true
+        },
+        "46250962124979": {
+          "id": "46250962124979",
+          "size_raw": "XXL",
+          "size": "2XL",
+          "color": "SEA",
+          "price": "160.00",
+          "available": true
+        }
+      },
+      "first_seen_utc": "2026-12-06T21:15:40+00:00"
+    },
+    "8751851700403": {
+      "id": "8751851700403",
+      "handle": "superweight-zip-hoodie-sea",
+      "title": "SUPERWEIGHT ZIP HOODIE",
+      "product_type": "HOODIES",
+      "tags": [
+        "ecom 12.6",
+        "style-doubleHoodie"
+      ],
+      "url": "https://skylrk.com/products/superweight-zip-hoodie-sea",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/hoodie_blue_A_v2.png",
+      "price": "280.00",
+      "currency": "USD",
+      "colors": [
+        "SEA"
+      ],
+      "overall_available": true,
+      "variants": {
+        "46250952392883": {
+          "id": "46250952392883",
+          "size_raw": "XS",
+          "size": "XS",
+          "color": "SEA",
+          "price": "280.00",
+          "available": true
+        },
+        "46250952425651": {
+          "id": "46250952425651",
+          "size_raw": "S",
+          "size": "S",
+          "color": "SEA",
+          "price": "280.00",
+          "available": true
+        },
+        "46250952458419": {
+          "id": "46250952458419",
+          "size_raw": "M",
+          "size": "M",
+          "color": "SEA",
+          "price": "280.00",
+          "available": true
+        },
+        "46250952491187": {
+          "id": "46250952491187",
+          "size_raw": "L",
+          "size": "L",
+          "color": "SEA",
+          "price": "280.00",
+          "available": true
+        },
+        "46250952523955": {
+          "id": "46250952523955",
+          "size_raw": "XL",
+          "size": "XL",
+          "color": "SEA",
+          "price": "280.00",
+          "available": true
+        },
+        "46250952556723": {
+          "id": "46250952556723",
+          "size_raw": "XXL",
+          "size": "2XL",
+          "color": "SEA",
+          "price": "280.00",
+          "available": true
+        }
+      },
+      "first_seen_utc": "2026-12-06T21:15:40+00:00"
+    },
     "8474515636403": {
       "id": "8474515636403",
       "handle": "juice-i",
@@ -509,10 +1167,9 @@
     "new:8538096631987": "2026-11-11T17:22:42+00:00",
     "new:8604882075827": "2026-11-13T07:54:05+00:00",
     "update:8746467688627:834349c5bf47": "2026-11-08T01:44:07+00:00",
-    "update:8704360218803:415757efd8c3": "2026-11-06T17:24:49+00:00",
     "restock:8259793748147:CAVE:S+XS": "2026-11-06T22:12:27+00:00",
     "new:8560945266867": "2026-11-11T17:22:42+00:00",
-    "new:8551796211891": "2026-11-11T23:31:35+00:00",
+    "new:8551796211891": "2026-12-06T21:15:40+00:00",
     "new:8465952964787": "2026-11-12T20:19:09+00:00",
     "new:8465997463731": "2026-11-12T20:19:09+00:00",
     "update:8465997398195:415757efd8c3": "2026-11-12T20:19:09+00:00",
@@ -541,6 +1198,16 @@
     "new:8783956017331": "2026-12-03T17:30:44+00:00",
     "new:8783955165363": "2026-12-03T17:30:44+00:00",
     "new:8783955034291": "2026-12-03T17:30:44+00:00",
-    "new:8817541939379": "2026-12-03T17:30:44+00:00"
+    "new:8817541939379": "2026-12-03T17:30:44+00:00",
+    "new:8746467688627": "2026-12-06T21:15:40+00:00",
+    "new:8551821934771": "2026-12-06T21:15:40+00:00",
+    "new:8551827112115": "2026-12-06T21:15:40+00:00",
+    "new:8832987726003": "2026-12-06T21:15:40+00:00",
+    "new:8832896991411": "2026-12-06T21:15:40+00:00",
+    "new:8787356745907": "2026-12-06T21:15:40+00:00",
+    "new:8787356090547": "2026-12-06T21:15:40+00:00",
+    "new:8751857926323": "2026-12-06T21:15:40+00:00",
+    "new:8751854813363": "2026-12-06T21:15:40+00:00",
+    "new:8751851700403": "2026-12-06T21:15:40+00:00"
   }
 }
