@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "last_check": {
-    "utc": "2026-12-08T12:19:19+00:00",
-    "hkt": "2026-12-08T20:19:19+08:00",
+    "utc": "2026-12-08T23:37:44+00:00",
+    "hkt": "2026-12-09T07:37:44+08:00",
     "status": "ok",
     "products_tracked": 25
   },
@@ -56,7 +56,7 @@
           "size": "M",
           "color": "SUPER BLUE",
           "price": "140.00",
-          "available": true
+          "available": false
         },
         "46230773104819": {
           "id": "46230773104819",
@@ -64,7 +64,7 @@
           "size": "L",
           "color": "SUPER BLUE",
           "price": "140.00",
-          "available": true
+          "available": false
         },
         "46230773137587": {
           "id": "46230773137587",
