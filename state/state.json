@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "last_check": {
-    "utc": "2026-12-09T22:47:27+00:00",
-    "hkt": "2026-12-10T06:47:27+08:00",
+    "utc": "2026-12-10T10:51:31+00:00",
+    "hkt": "2026-12-10T18:51:31+08:00",
     "status": "ok",
     "products_tracked": 25
   },
@@ -190,7 +190,7 @@
         "style-reverseSweatsJogger"
       ],
       "url": "https://skylrk.com/products/reverse-sweats-4",
-      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/IMG_3363.png",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/IMG_3364.png",
       "price": "160.00",
       "currency": "USD",
       "colors": [
@@ -537,7 +537,7 @@
         "style-reverseSweatsJogger"
       ],
       "url": "https://skylrk.com/products/reverse-sweats-2",
-      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/REVERSEJOGGER_SEA_BACK1.png",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/REVERSEJOGGER_SEA_FRONT2.png",
       "price": "160.00",
       "currency": "USD",
       "colors": [
@@ -1204,6 +1204,8 @@
     "new:8787356090547": "2026-12-06T21:15:40+00:00",
     "new:8751857926323": "2026-12-06T21:15:40+00:00",
     "new:8751854813363": "2026-12-06T21:15:40+00:00",
-    "new:8751851700403": "2026-12-06T21:15:40+00:00"
+    "new:8751851700403": "2026-12-06T21:15:40+00:00",
+    "update:8832987726003:5bdbfb234611": "2026-12-10T10:51:31+00:00",
+    "update:8751854813363:2f6d005c88cd": "2026-12-10T10:51:31+00:00"
   }
 }
