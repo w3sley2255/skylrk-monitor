@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "last_check": {
-    "utc": "2026-12-22T15:45:12+00:00",
-    "hkt": "2026-12-22T23:45:12+08:00",
+    "utc": "2026-12-22T21:03:10+00:00",
+    "hkt": "2026-12-23T05:03:10+08:00",
     "status": "ok",
     "products_tracked": 25
   },
@@ -168,7 +168,7 @@
           "size": "XL",
           "color": "SUPER BLUE",
           "price": "140.00",
-          "available": true
+          "available": false
         },
         "46230773170355": {
           "id": "46230773170355",
