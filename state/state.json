@@ -1,18 +1,345 @@
 {
   "schema_version": 1,
   "last_check": {
-    "utc": "2026-12-23T01:14:03+00:00",
-    "hkt": "2026-12-23T09:14:03+08:00",
+    "utc": "2026-12-23T07:15:20+00:00",
+    "hkt": "2026-12-23T15:15:20+08:00",
     "status": "ok",
-    "products_tracked": 25
+    "products_tracked": 28
   },
   "products": {
+    "8604882075827": {
+      "id": "8604882075827",
+      "handle": "reverse-no-zip-dots",
+      "title": "NO ZIP - DOTS",
+      "product_type": "HOODIES",
+      "tags": [
+        "11.12 restock",
+        "11.22",
+        "ecom 10.23",
+        "korea-pop-up 10.22",
+        "style-noziphoodie"
+      ],
+      "url": "https://skylrk.com/products/reverse-no-zip-dots",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/NOZIPHOODIE_DOTS_FRONT.png",
+      "price": "240.00",
+      "currency": "USD",
+      "colors": [
+        "DOTS"
+      ],
+      "overall_available": true,
+      "variants": {
+        "45827209134259": {
+          "id": "45827209134259",
+          "size_raw": "XS",
+          "size": "XS",
+          "color": "DOTS",
+          "price": "240.00",
+          "available": true
+        },
+        "45827209167027": {
+          "id": "45827209167027",
+          "size_raw": "S",
+          "size": "S",
+          "color": "DOTS",
+          "price": "240.00",
+          "available": false
+        },
+        "45827209199795": {
+          "id": "45827209199795",
+          "size_raw": "M",
+          "size": "M",
+          "color": "DOTS",
+          "price": "240.00",
+          "available": false
+        },
+        "45827209232563": {
+          "id": "45827209232563",
+          "size_raw": "L",
+          "size": "L",
+          "color": "DOTS",
+          "price": "240.00",
+          "available": false
+        },
+        "45827209265331": {
+          "id": "45827209265331",
+          "size_raw": "XL",
+          "size": "XL",
+          "color": "DOTS",
+          "price": "240.00",
+          "available": false
+        },
+        "45827209298099": {
+          "id": "45827209298099",
+          "size_raw": "XXL",
+          "size": "2XL",
+          "color": "DOTS",
+          "price": "240.00",
+          "available": false
+        }
+      },
+      "first_seen_utc": "2026-12-23T07:15:20+00:00"
+    },
+    "8259793748147": {
+      "id": "8259793748147",
+      "handle": "hoodie",
+      "title": "HOODIE",
+      "product_type": "HOODIES",
+      "tags": [
+        "11.22",
+        "11.24 restock",
+        "12.22",
+        "afterHB",
+        "apparel",
+        "ecom 10.23",
+        "ECOM 11.12",
+        "ECOM 11.23",
+        "HB",
+        "HOODIES",
+        "korea-pop-up 10.22",
+        "preorder",
+        "Shop",
+        "skylrkw2",
+        "style-hoodie"
+      ],
+      "url": "https://skylrk.com/products/hoodie",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/HOODIE_CAVE_v2_FRONTcopy.png",
+      "price": "140.00",
+      "currency": "USD",
+      "colors": [
+        "CAVE",
+        "JELLY"
+      ],
+      "overall_available": true,
+      "variants": {
+        "44948606124211": {
+          "id": "44948606124211",
+          "size_raw": "XS",
+          "size": "XS",
+          "color": "CAVE",
+          "price": "140.00",
+          "available": true
+        },
+        "44948606091443": {
+          "id": "44948606091443",
+          "size_raw": "S",
+          "size": "S",
+          "color": "CAVE",
+          "price": "140.00",
+          "available": false
+        },
+        "44948606058675": {
+          "id": "44948606058675",
+          "size_raw": "M",
+          "size": "M",
+          "color": "CAVE",
+          "price": "140.00",
+          "available": true
+        },
+        "44948606025907": {
+          "id": "44948606025907",
+          "size_raw": "L",
+          "size": "L",
+          "color": "CAVE",
+          "price": "140.00",
+          "available": true
+        },
+        "44948605993139": {
+          "id": "44948605993139",
+          "size_raw": "XL",
+          "size": "XL",
+          "color": "CAVE",
+          "price": "140.00",
+          "available": true
+        },
+        "44948605960371": {
+          "id": "44948605960371",
+          "size_raw": "2XL",
+          "size": "2XL",
+          "color": "CAVE",
+          "price": "140.00",
+          "available": false
+        },
+        "44911542501555": {
+          "id": "44911542501555",
+          "size_raw": "XS",
+          "size": "XS",
+          "color": "JELLY",
+          "price": "140.00",
+          "available": true
+        },
+        "44911542468787": {
+          "id": "44911542468787",
+          "size_raw": "S",
+          "size": "S",
+          "color": "JELLY",
+          "price": "140.00",
+          "available": true
+        },
+        "44911542436019": {
+          "id": "44911542436019",
+          "size_raw": "M",
+          "size": "M",
+          "color": "JELLY",
+          "price": "140.00",
+          "available": true
+        },
+        "44911542403251": {
+          "id": "44911542403251",
+          "size_raw": "L",
+          "size": "L",
+          "color": "JELLY",
+          "price": "140.00",
+          "available": true
+        },
+        "44911542370483": {
+          "id": "44911542370483",
+          "size_raw": "XL",
+          "size": "XL",
+          "color": "JELLY",
+          "price": "140.00",
+          "available": true
+        },
+        "44911542337715": {
+          "id": "44911542337715",
+          "size_raw": "2XL",
+          "size": "2XL",
+          "color": "JELLY",
+          "price": "140.00",
+          "available": false
+        }
+      },
+      "first_seen_utc": "2026-12-23T07:15:20+00:00"
+    },
+    "8551744503987": {
+      "id": "8551744503987",
+      "handle": "boxy-t-shirt-copy",
+      "title": "BOXY T-SHIRT - 3 PACK",
+      "product_type": "Tops",
+      "tags": [
+        "08.13 DROP",
+        "09.17 DROP_evergreen",
+        "11.20 DROP",
+        "11.22",
+        "evergreen_0716",
+        "nyc-pop-up",
+        "TEE"
+      ],
+      "url": "https://skylrk.com/products/boxy-t-shirt-copy",
+      "image": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/SLT043-P0020_FRONT_THREE_500a2281-3483-4410-bd29-54fbc9f69c68.png",
+      "price": "90.00",
+      "currency": "USD",
+      "colors": [
+        "JET",
+        "PAPER"
+      ],
+      "overall_available": true,
+      "variants": {
+        "45670960038067": {
+          "id": "45670960038067",
+          "size_raw": "XS",
+          "size": "XS",
+          "color": "PAPER",
+          "price": "90.00",
+          "available": false
+        },
+        "45670960070835": {
+          "id": "45670960070835",
+          "size_raw": "S",
+          "size": "S",
+          "color": "PAPER",
+          "price": "90.00",
+          "available": false
+        },
+        "45670960103603": {
+          "id": "45670960103603",
+          "size_raw": "M",
+          "size": "M",
+          "color": "PAPER",
+          "price": "90.00",
+          "available": false
+        },
+        "45670960136371": {
+          "id": "45670960136371",
+          "size_raw": "L",
+          "size": "L",
+          "color": "PAPER",
+          "price": "90.00",
+          "available": false
+        },
+        "45670960169139": {
+          "id": "45670960169139",
+          "size_raw": "XL",
+          "size": "XL",
+          "color": "PAPER",
+          "price": "90.00",
+          "available": false
+        },
+        "45670960201907": {
+          "id": "45670960201907",
+          "size_raw": "XXL",
+          "size": "2XL",
+          "color": "PAPER",
+          "price": "90.00",
+          "available": false
+        },
+        "45696139362483": {
+          "id": "45696139362483",
+          "size_raw": "XS",
+          "size": "XS",
+          "color": "JET",
+          "price": "90.00",
+          "available": true
+        },
+        "45696139395251": {
+          "id": "45696139395251",
+          "size_raw": "S",
+          "size": "S",
+          "color": "JET",
+          "price": "90.00",
+          "available": true
+        },
+        "45696139428019": {
+          "id": "45696139428019",
+          "size_raw": "M",
+          "size": "M",
+          "color": "JET",
+          "price": "90.00",
+          "available": true
+        },
+        "45696139460787": {
+          "id": "45696139460787",
+          "size_raw": "L",
+          "size": "L",
+          "color": "JET",
+          "price": "90.00",
+          "available": true
+        },
+        "45696139493555": {
+          "id": "45696139493555",
+          "size_raw": "XL",
+          "size": "XL",
+          "color": "JET",
+          "price": "90.00",
+          "available": true
+        },
+        "45696139526323": {
+          "id": "45696139526323",
+          "size_raw": "XXL",
+          "size": "2XL",
+          "color": "JET",
+          "price": "90.00",
+          "available": true
+        }
+      },
+      "first_seen_utc": "2026-12-23T07:15:20+00:00"
+    },
     "8551827112115": {
       "id": "8551827112115",
       "handle": "juice-i-2",
       "title": "JUICE",
       "product_type": "Accessories",
       "tags": [
+        "11.22",
         "12.06 AUDIO",
         "korea-pop-up 10.22",
         "nyc-online",
@@ -45,6 +372,7 @@
       "title": "JUICE",
       "product_type": "Accessories",
       "tags": [
+        "11.22",
         "12.06 AUDIO",
         "korea-pop-up 10.22",
         "nyc-online",
@@ -77,6 +405,7 @@
       "title": "DOMO (S)",
       "product_type": "SPEAKERS",
       "tags": [
+        "11.22",
         "12.06 AUDIO",
         "korea-pop-up 10.22",
         "nyc-pop-up",
@@ -108,6 +437,7 @@
       "title": "HOODIE - SUPER BLUE",
       "product_type": "HOODIES",
       "tags": [
+        "11.22",
         "12.16 DROP ECOM",
         "afterHB",
         "apparel",
@@ -128,7 +458,7 @@
       "colors": [
         "SUPER BLUE"
       ],
-      "overall_available": true,
+      "overall_available": false,
       "variants": {
         "46230773006515": {
           "id": "46230773006515",
@@ -144,7 +474,7 @@
           "size": "S",
           "color": "SUPER BLUE",
           "price": "140.00",
-          "available": true
+          "available": false
         },
         "46230773072051": {
           "id": "46230773072051",
@@ -187,6 +517,7 @@
       "title": "REVERSE SWEATS JOGGER",
       "product_type": "BOTTOMS",
       "tags": [
+        "11.22",
         "ecom 12.6",
         "style-reverseSweatsJogger"
       ],
@@ -256,6 +587,7 @@
       "title": "SUPERWEIGHT ZIP HOODIE",
       "product_type": "HOODIES",
       "tags": [
+        "11.22",
         "ecom 12.6",
         "style-doubleHoodie"
       ],
@@ -325,6 +657,7 @@
       "title": "SUPERWEIGHT ZIP HOODIE",
       "product_type": "HOODIES",
       "tags": [
+        "11.22",
         "ecom 12.6",
         "style-doubleHoodie"
       ],
@@ -394,6 +727,7 @@
       "title": "SUPERWEIGHT ZIP HOODIE",
       "product_type": "HOODIES",
       "tags": [
+        "11.22",
         "ecom 12.6",
         "style-doubleHoodie"
       ],
@@ -463,6 +797,7 @@
       "title": "BOXER BRIEF 3-PACK",
       "product_type": "UNDERWEAR",
       "tags": [
+        "11.22",
         "ACCESSORIES",
         "apparel",
         "ecom 12.6",
@@ -534,6 +869,7 @@
       "title": "REVERSE SWEATS JOGGER",
       "product_type": "BOTTOMS",
       "tags": [
+        "11.22",
         "ecom 12.6",
         "style-reverseSweatsJogger"
       ],
@@ -603,6 +939,7 @@
       "title": "SUPERWEIGHT ZIP HOODIE",
       "product_type": "HOODIES",
       "tags": [
+        "11.22",
         "ecom 12.6",
         "style-doubleHoodie"
       ],
@@ -905,6 +1242,7 @@
       "title": "LED IN-EAR WIRED EARBUDS",
       "product_type": "EARPHONES",
       "tags": [
+        "11.22",
         "12.06 AUDIO",
         "style-ledEarbuds"
       ],
@@ -934,6 +1272,7 @@
       "title": "LED IN-EAR WIRED EARBUDS",
       "product_type": "EARPHONES",
       "tags": [
+        "11.22",
         "12.06 AUDIO",
         "style-ledEarbuds"
       ],
@@ -963,6 +1302,7 @@
       "title": "LED IN-EAR WIRED EARBUDS",
       "product_type": "EARPHONES",
       "tags": [
+        "11.22",
         "12.06 AUDIO",
         "style-ledEarbuds"
       ],
@@ -1159,7 +1499,7 @@
     }
   },
   "ledger": {
-    "new:8259793748147": "2026-11-25T19:11:22+00:00",
+    "new:8259793748147": "2026-12-23T07:15:20+00:00",
     "new:8551796211891": "2026-12-17T22:31:24+00:00",
     "new:8474515636403": "2026-12-03T17:30:44+00:00",
     "new:8551792771251": "2026-12-03T17:30:44+00:00",
@@ -1191,10 +1531,12 @@
     "update:8751854813363:5dc25d581134": "2026-12-11T03:56:07+00:00",
     "update:8783957721267:415757efd8c3": "2026-12-11T20:20:29+00:00",
     "update:8783957721267:834349c5bf47": "2026-12-12T10:35:45+00:00",
-    "update:8746467688627:834349c5bf47": "2026-12-16T19:30:46+00:00",
+    "update:8746467688627:834349c5bf47": "2026-12-23T07:15:20+00:00",
     "update:8551821934771:415757efd8c3": "2026-12-17T06:56:20+00:00",
     "update:8551827112115:415757efd8c3": "2026-12-17T06:56:20+00:00",
     "update:8783957295283:a3c1927150cd": "2026-12-17T06:56:20+00:00",
-    "restock:8746467688627:SUPER BLUE:S": "2026-12-22T08:02:48+00:00"
+    "restock:8746467688627:SUPER BLUE:S": "2026-12-22T08:02:48+00:00",
+    "new:8604882075827": "2026-12-23T07:15:20+00:00",
+    "new:8551744503987": "2026-12-23T07:15:20+00:00"
   }
 }
