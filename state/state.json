@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "last_check": {
-    "utc": "2026-12-23T07:15:20+00:00",
-    "hkt": "2026-12-23T15:15:20+08:00",
+    "utc": "2026-12-23T14:54:46+00:00",
+    "hkt": "2026-12-23T22:54:46+08:00",
     "status": "ok",
     "products_tracked": 28
   },
@@ -106,8 +106,7 @@
       "price": "140.00",
       "currency": "USD",
       "colors": [
-        "CAVE",
-        "JELLY"
+        "CAVE"
       ],
       "overall_available": true,
       "variants": {
@@ -156,54 +155,6 @@
           "size_raw": "2XL",
           "size": "2XL",
           "color": "CAVE",
-          "price": "140.00",
-          "available": false
-        },
-        "44911542501555": {
-          "id": "44911542501555",
-          "size_raw": "XS",
-          "size": "XS",
-          "color": "JELLY",
-          "price": "140.00",
-          "available": true
-        },
-        "44911542468787": {
-          "id": "44911542468787",
-          "size_raw": "S",
-          "size": "S",
-          "color": "JELLY",
-          "price": "140.00",
-          "available": true
-        },
-        "44911542436019": {
-          "id": "44911542436019",
-          "size_raw": "M",
-          "size": "M",
-          "color": "JELLY",
-          "price": "140.00",
-          "available": true
-        },
-        "44911542403251": {
-          "id": "44911542403251",
-          "size_raw": "L",
-          "size": "L",
-          "color": "JELLY",
-          "price": "140.00",
-          "available": true
-        },
-        "44911542370483": {
-          "id": "44911542370483",
-          "size_raw": "XL",
-          "size": "XL",
-          "color": "JELLY",
-          "price": "140.00",
-          "available": true
-        },
-        "44911542337715": {
-          "id": "44911542337715",
-          "size_raw": "2XL",
-          "size": "2XL",
-          "color": "JELLY",
           "price": "140.00",
           "available": false
         }
@@ -458,7 +409,7 @@
       "colors": [
         "SUPER BLUE"
       ],
-      "overall_available": false,
+      "overall_available": true,
       "variants": {
         "46230773006515": {
           "id": "46230773006515",
@@ -506,7 +457,7 @@
           "size": "2XL",
           "color": "SUPER BLUE",
           "price": "140.00",
-          "available": false
+          "available": true
         }
       },
       "first_seen_utc": "2026-12-06T21:15:40+00:00"
@@ -1537,6 +1488,8 @@
     "update:8783957295283:a3c1927150cd": "2026-12-17T06:56:20+00:00",
     "restock:8746467688627:SUPER BLUE:S": "2026-12-22T08:02:48+00:00",
     "new:8604882075827": "2026-12-23T07:15:20+00:00",
-    "new:8551744503987": "2026-12-23T07:15:20+00:00"
+    "new:8551744503987": "2026-12-23T07:15:20+00:00",
+    "update:8259793748147:5de739b864b8": "2026-12-23T14:54:46+00:00",
+    "update:8746467688627:415757efd8c3": "2026-12-23T14:54:46+00:00"
   }
 }
