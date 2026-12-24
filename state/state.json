@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "last_check": {
-    "utc": "2026-12-24T14:16:16+00:00",
-    "hkt": "2026-12-24T22:16:16+08:00",
+    "utc": "2026-12-24T19:59:45+00:00",
+    "hkt": "2026-12-25T03:59:45+08:00",
     "status": "ok",
     "products_tracked": 28
   },
@@ -116,7 +116,7 @@
           "size": "XS",
           "color": "CAVE",
           "price": "140.00",
-          "available": true
+          "available": false
         },
         "44948606091443": {
           "id": "44948606091443",
