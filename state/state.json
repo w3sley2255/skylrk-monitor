@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "last_check": {
-    "utc": "2027-01-02T03:42:12+00:00",
-    "hkt": "2027-01-02T11:42:12+08:00",
+    "utc": "2027-01-02T10:50:46+00:00",
+    "hkt": "2027-01-02T18:50:46+08:00",
     "status": "ok",
     "products_tracked": 41
   },
@@ -1147,7 +1147,7 @@
           "size": "2XL",
           "color": "JET",
           "price": "90.00",
-          "available": true
+          "available": false
         }
       },
       "first_seen_utc": "2026-12-23T07:15:20+00:00"
