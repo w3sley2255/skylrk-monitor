@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "last_check": {
-    "utc": "2027-01-02T10:50:46+00:00",
-    "hkt": "2027-01-02T18:50:46+08:00",
+    "utc": "2027-01-02T17:09:00+00:00",
+    "hkt": "2027-01-03T01:09:00+08:00",
     "status": "ok",
     "products_tracked": 41
   },
@@ -313,7 +313,7 @@
           "size": "XS",
           "color": "NAVY",
           "price": "240.00",
-          "available": true
+          "available": false
         },
         "46073675645107": {
           "id": "46073675645107",
